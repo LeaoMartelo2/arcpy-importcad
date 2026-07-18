@@ -15,6 +15,6 @@ This tool returns 5 feature classes always, as WebAppBuilder does not alllow you
 | 2 | spatial_Ref  | Spatial Reference | Input | Optional | No | Defaults to Sirgas 2000 UTM 22S |
 | 3 | out_points | Feature Class | Output | Derived | No | |
 | 4 | out_polygon | Feature Class | Output | Derived | No | |
-| 4 | out_polyline | Feature Class | Output | Derived | No | |
-| 4 | out_multipatch | Feature Class | Output | Derived | No | |
-| 4 | out_annotation | Feature Class | Output | Derived | No | |
+| 5 | out_polyline | Feature Class | Output | Derived | No | |
+| 6 | out_multipatch | Feature Class | Output | Derived | No | |
+| 7 | out_annotation | Feature Class | Output | Derived | No | |
